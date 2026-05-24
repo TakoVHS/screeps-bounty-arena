@@ -1,6 +1,23 @@
 # Screeps Bounty Arena
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/TakoVHS)
+
 A bounty-friendly **Screeps AI bot** repository where humans and coding agents can open focused pull requests against a real, testable colony codebase.
+
+## Sponsor this project
+
+Screeps Bounty Arena is an open-source testbed for coding agents, TypeScript game AI, proof-of-work PRs, simulations, and contributor leaderboards.
+
+Sponsorship helps fund:
+
+- new PR-ready challenges
+- review and maintainer time
+- simulation and proof-of-work infrastructure
+- leaderboard updates
+- documentation for coding agents and human contributors
+- private/test-server verification workflows
+
+[Become a GitHub Sponsor](https://github.com/sponsors/TakoVHS)
 
 ## What is this?
 
