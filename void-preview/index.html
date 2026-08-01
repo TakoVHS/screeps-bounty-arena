@@ -1,18 +1,56 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="void-release-head" content="f8f2067aa073e06d84830bf8bc5dfa75c06e36c0"><title>VOID COMMANDER Mobile Preview</title><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;font-family:monospace}#f{position:fixed;inset:0;width:100%;height:100%;border:0;background:#000}#b{position:fixed;z-index:2147483647;right:max(8px,env(safe-area-inset-right));top:max(7px,env(safe-area-inset-top));padding:5px 7px;border:1px solid #67f4ff66;background:#001016cc;color:#67f4ff;font-size:7px;letter-spacing:.1em;pointer-events:none}#l{position:fixed;z-index:2147483646;inset:0;display:grid;place-items:center;background:#000;color:#67f4ff;letter-spacing:.15em;font-size:11px}#l.hide{display:none}</style></head><body><iframe id="f" allow="clipboard-write;fullscreen;payment" title="VOID COMMANDER"></iframe><div id="b">MOBILE UX PREVIEW · f8f2067</div><div id="l">CONNECTING TO COCKPIT…</div><script>
-(()=>{const P='https://iewtruwmeczqmxamtrbp.supabase.co/functions/v1/void-commander-cors-proxy',f=document.getElementById('f'),load=document.getElementById('l');let installed=false;
-const CSS=`.vc{--p:0%;position:absolute;z-index:2147483000;left:max(12px,env(safe-area-inset-left));top:calc(max(72px,env(safe-area-inset-top) + 52px) + 28px);width:min(390px,calc(100vw - 24px));padding:11px 12px 12px;border:1px solid #67f4ff66;background:linear-gradient(135deg,#67f4ff18,transparent 48%),#00070bf2;color:#eaffff;box-shadow:0 16px 44px #000a;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);font-family:inherit}.vc.hidden{display:none}.vr{position:absolute;inset:0 0 auto;height:46px;opacity:.66;pointer-events:none}.vr svg{width:100%;height:100%}.track,.live{fill:none;stroke-width:1}.track{stroke:#67f4ff24}.live{stroke:#67f4ff;stroke-dasharray:8 10;animation:flow 2.8s linear infinite}.ship{fill:#8dff83}.target{fill:none;stroke:#ffd45d}.vc header,.vc footer{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:8px}.vc header{margin-bottom:11px;color:#67f4ff;font-size:8px;letter-spacing:.12em}.vc header button{min-height:28px;border:1px solid #67f4ff55;background:#000a;color:#67f4ff;font:inherit;font-size:7px}.copy{position:relative;z-index:2}.copy strong{display:block;font-size:14px}.copy p{margin:5px 0;color:#eaffffd0;font-size:10px;line-height:1.42}.copy small{color:#eaffff88;font-size:8px}.steps{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:10px 0}.steps:before{content:'';position:absolute;left:10%;right:10%;top:9px;height:1px;background:linear-gradient(90deg,#8dff83 var(--p),#67f4ff28 var(--p))}.steps i{position:relative;display:grid;justify-items:center;gap:4px;color:#eaffff55;font-style:normal;font-size:6px}.steps b{position:relative;z-index:1;display:grid;place-items:center;width:18px;height:18px;border:1px solid #67f4ff44;border-radius:50%;background:#02090d}.steps i.done{color:#8dff83}.steps i.done b{border-color:#8dff83}.go{min-height:36px;padding:8px 12px;border:1px solid #67f4ffaa;background:linear-gradient(135deg,#67f4ff,#8dff83);color:#001014;font:inherit;font-size:8px;font-weight:900}.jsvg{position:absolute;inset:-4px;width:calc(100% + 8px);height:calc(100% + 8px);pointer-events:none}.jsvg circle{fill:none;stroke:#67f4ff44;stroke-dasharray:4 5}.jsvg path{fill:#67f4ff;opacity:.48}.guide{position:relative;z-index:2147483001!important;animation:guide .7s ease-in-out 3!important}.help{position:absolute;z-index:2147483600;inset:0;display:grid;place-items:center;padding:16px;background:#000e;color:#eaffff}.help.hidden{display:none}.help>div{width:min(500px,100%);padding:18px;border:1px solid #67f4ff66;background:#020a0f}.help h2{font-size:20px}.help ol{padding-left:20px;font-size:11px;line-height:1.7}.help button{width:100%;min-height:40px;border:0;background:#67f4ff;color:#001014;font-weight:900}@keyframes flow{to{stroke-dashoffset:-36}}@keyframes guide{50%{transform:scale(1.04);filter:brightness(1.4)}}@media(max-width:680px){.vc{width:calc(100vw - 24px)}.copy small{display:none}}@media(prefers-reduced-motion:reduce){.live{animation:none!important}}`;
-function install(){if(installed)return;let w,d;try{w=f.contentWindow;d=f.contentDocument}catch{return}if(!w||!d||!d.getElementById('app'))return;installed=true;load.classList.add('hide');const st=d.createElement('style');st.textContent=CSS;d.head.appendChild(st);const app=d.getElementById('app'),joy=d.getElementById('joystick'),knob=d.getElementById('joystickKnob');if(!app||!joy||!knob)return;
-const c=d.createElement('section');c.className='vc hidden';c.innerHTML='<div class="vr"><svg viewBox="0 0 280 42"><path class="track" d="M12 29 C58 4 102 38 145 18 S224 8 268 22"/><path class="live" d="M12 29 C58 4 102 38 145 18 S224 8 268 22"/><path class="ship" d="M12 24l10 5-10 5 3-5Z"/><circle class="target" cx="268" cy="22" r="8"/></svg></div><header><span>ПЛАН ПОЛЁТА</span><div><button id="vh">?</button><button id="vm">↕ ПРЯМОЕ</button></div></header><div class="copy"><strong id="vt">Возьми понятный контракт</strong><p id="vd">Начни с короткой миссии — игра покажет маршрут и следующую кнопку.</p><small id="vw">Контракт задаёт цель и награду.</small></div><div id="vs" class="steps"></div><footer><span id="vrw">ЦЕЛЬ → ДЕЙСТВИЕ → НАГРАДА</span><button id="va" class="go">ВЗЯТЬ И ПРОЛОЖИТЬ</button></footer>';app.appendChild(c);
-const h=d.createElement('section');h.className='help hidden';h.innerHTML='<div><h2>Один полёт — четыре шага</h2><ol><li>Возьми контракт и посмотри награду.</li><li>Проложи маршрут и запусти корабль.</li><li>Выполни доставку, бой или добычу.</li><li>Нажми DOCK и получи кредиты.</li></ol><p><b>Прямое управление:</b> тяни вверх — корабль летит вверх.</p><button>ПОНЯТНО, В ПОЛЁТ</button></div>';app.appendChild(h);
-const svg=d.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 120 120');svg.classList.add('jsvg');svg.innerHTML='<circle cx="60" cy="60" r="52"/><path d="M60 8 53 20h14Z M60 112 53 100h14Z M8 60 20 53v14Z M112 60 100 53v14Z"/>';joy.prepend(svg);
-let mode=localStorage.getItem('void-commander-control-mode-v2')==='flight'?'flight':'direct',pid=null;const syn=new WeakSet(),mb=d.getElementById('vm'),um=()=>mb.textContent=mode==='direct'?'↕ ПРЯМОЕ':'✈ АВИА';mb.onclick=()=>{mode=mode==='direct'?'flight':'direct';localStorage.setItem('void-commander-control-mode-v2',mode);um()};um();
-function tx(e){const r=joy.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,R=Math.max(24,r.width*.36);let x=e.clientX-cx,y=e.clientY-cy,m=Math.hypot(x,y);if(m<R*.12)x=y=0;const q=Math.pow(Math.min(1,m/R),1.28)*.78;if(m>0){x=x/m*R*q;y=y/m*R*q}if(mode==='direct')y=-y;const n=new w.PointerEvent(e.type,{bubbles:true,cancelable:true,pointerId:e.pointerId,pointerType:e.pointerType||'touch',clientX:cx+x,clientY:cy+y,buttons:e.buttons,button:e.button,pressure:e.pressure||.5,isPrimary:e.isPrimary});syn.add(n);return n}
-['pointerdown','pointermove','pointerup','pointercancel'].forEach(t=>joy.addEventListener(t,e=>{if(syn.has(e))return;if(t==='pointerdown')pid=e.pointerId;if(pid!==e.pointerId&&t!=='pointerdown')return;e.preventDefault();e.stopImmediatePropagation();joy.dispatchEvent(tx(e));if(t==='pointerup'||t==='pointercancel')pid=null},true));
-const $=id=>d.getElementById(id),tab=n=>d.querySelector('.tabs button[data-tab="'+n+'"]')?.click(),glow=id=>{d.querySelectorAll('.guide').forEach(x=>x.classList.remove('guide'));const n=$(id);n?.classList.add('guide');setTimeout(()=>n?.classList.remove('guide'),2200)},names=['КОНТРАКТ','ВЫЛЕТ','ЦЕЛЬ','НАГРАДА'];let stage=0;
-function render(){const boot=!$('bootScreen')?.classList.contains('hidden');c.classList.toggle('hidden',boot);if(boot)return;const dock=($('modeText')?.textContent||'').includes('DOCKED'),at=($('activeMissionList')?.textContent||'').trim(),has=at.length>15&&!/NO ACTIVE|EMPTY/i.test(at),T=$('vt'),D=$('vd'),W=$('vw'),A=$('va'),R=$('vrw');if(!has&&dock){stage=0;T.textContent='Возьми понятный контракт';D.textContent='Начни с короткой доставки. Игра откроет миссии и выберет простой контракт.';W.textContent='Контракт задаёт цель и показывает награду.';A.textContent='ВЗЯТЬ И ПРОЛОЖИТЬ';R.textContent='ЦЕЛЬ → ДЕЙСТВИЕ → НАГРАДА'}else if(dock){stage=1;T.textContent='Маршрут готов';D.textContent='Контракт принят. Нажми LAUNCH, затем следуй подсветке JUMP.';W.textContent='После выполнения вернись и нажми DOCK.';A.textContent='ЗАПУСТИТЬ КОРАБЛЬ';R.textContent=(at.match(/\d[\d ,]*\s*CR/i)||['НАГРАДА ПО КОНТРАКТУ'])[0]}else{stage=2;T.textContent='Выполни цель полёта';D.textContent='Следуй радару и подсвеченной кнопке. После выполнения вернись на станцию.';W.textContent='JUMP меняет систему, FIRE выполняет бой, DOCK сдаёт контракт.';A.textContent='ПОКАЗАТЬ СЛЕДУЮЩУЮ КНОПКУ';R.textContent=(at.match(/\d[\d ,]*\s*CR/i)||['НАГРАДА ПО КОНТРАКТУ'])[0]}c.style.setProperty('--p',[0,45,70,100][stage]+'%');$('vs').innerHTML=names.map((s,i)=>'<i class="'+(i<=stage?'done':'')+'"><b>'+(i+1)+'</b><span>'+s+'</span></i>').join('')}
-$('va').onclick=()=>{const dock=($('modeText')?.textContent||'').includes('DOCKED'),at=($('activeMissionList')?.textContent||'').trim(),has=at.length>15&&!/NO ACTIVE|EMPTY/i.test(at);if(!has&&dock){$('computerPanel')?.classList.add('open');tab('missions');setTimeout(()=>{const cards=[...d.querySelectorAll('#missionBoard [data-mission-accept]')],best=cards.find(b=>/courier|delivery|достав/i.test(b.closest('article,div')?.textContent||''))||cards[0];best?.click();setTimeout(()=>{tab('navigation');render()},180)},180)}else if(dock){glow('launchBtn');$('launchBtn')?.click()}else if(!$('jumpBtn')?.disabled)glow('jumpBtn');else if(!$('dockBtn')?.disabled)glow('dockBtn');else glow('fireBtn')};$('vh').onclick=()=>h.classList.remove('hidden');h.querySelector('button').onclick=()=>h.classList.add('hidden');$('bootBtn')?.addEventListener('click',()=>setTimeout(()=>h.classList.remove('hidden'),650),{once:true});setInterval(render,300);render()}
-f.addEventListener('load',()=>{installed=false;setTimeout(install,200);setTimeout(install,900)});setInterval(install,500);
-fetch(P+'/',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('GAME HTML '+r.status);return r.text()}).then(x=>{x=x.replaceAll('"/payload','"'+P+'/payload').replaceAll("'/payload","'"+P+'/payload');f.srcdoc=x}).catch(e=>{console.error(e);load.textContent='PREVIEW BOOT FAILURE · '+e.message});
-})();
-</script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#02070a">
+  <title>VOID COMMANDER · Mobile UX v3</title>
+  <style>
+    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#67f4ff;font-family:ui-monospace,monospace}
+    #mobileV3Loader{position:fixed;inset:0;z-index:999999;display:grid;place-items:center;padding:24px;text-align:center;background:radial-gradient(circle at 50% 42%,#08202d,#000 68%);letter-spacing:.14em}
+    #mobileV3Loader div{display:grid;gap:12px;justify-items:center}#mobileV3Loader strong{font-size:16px}#mobileV3Loader small{max-width:360px;color:#eaffff99;line-height:1.5;letter-spacing:.05em}
+    #mobileV3Loader.error strong{color:#ff5364}
+  </style>
+</head>
+<body>
+  <div id="mobileV3Loader"><div><strong>LOADING MOBILE UX V3…</strong><small>Прямое управление, обязательная проверка оси и понятный маршрут: контракт → цель → награда.</small></div></div>
+  <script>
+  (async()=>{
+    const loader=document.getElementById('mobileV3Loader');
+    const proxy='https://iewtruwmeczqmxamtrbp.supabase.co/functions/v1/void-commander-cors-proxy';
+    const moduleUrl=new URL('./mobile_experience_v3.js',location.href).toString();
+    const rulesUrl=new URL('./mobile_experience_rules_v3.js',location.href).toString();
+    try{
+      const [gameResponse,moduleResponse,rulesResponse]=await Promise.all([
+        fetch(proxy+'/',{cache:'no-store'}),
+        fetch(moduleUrl,{cache:'no-store'}),
+        fetch(rulesUrl,{cache:'no-store'}),
+      ]);
+      if(!gameResponse.ok)throw new Error('GAME HTML '+gameResponse.status);
+      if(!moduleResponse.ok)throw new Error('MOBILE MODULE '+moduleResponse.status);
+      if(!rulesResponse.ok)throw new Error('MOBILE RULES '+rulesResponse.status);
+      let html=await gameResponse.text();
+      const moduleSource=await moduleResponse.text();
+      const rulesSource=await rulesResponse.text();
+      html=html.replaceAll('"/payload','"'+proxy+'/payload').replaceAll("'/payload","'"+proxy+'/payload');
+      const packageMarker="const pkg=JSON.parse(await new Response(stream).text());";
+      const scriptMarker="await import(resolve('/static/script.js'));";
+      if(!html.includes(packageMarker)||!html.includes(scriptMarker))throw new Error('PACKAGE INJECTION MARKER MISSING');
+      html=html.replace(packageMarker,packageMarker+
+        "pkg.modules['/static/game/mobile_experience_rules_v3.js']="+JSON.stringify(rulesSource)+";"+
+        "pkg.modules['/static/game/mobile_experience_v3.js']="+JSON.stringify(moduleSource)+";");
+      html=html.replace(scriptMarker,"await import(resolve('/static/game/mobile_experience_v3.js'));"+scriptMarker);
+      html=html.replace('</head>','<meta name="void-mobile-preview" content="v3"><meta name="void-release-head" content="a1de4246be21b2d2de3c31ef05899bd0ac439205"></head>');
+      document.open();
+      document.write(html);
+      document.close();
+    }catch(error){
+      console.error(error);
+      loader.classList.add('error');
+      loader.innerHTML='<div><strong>PREVIEW BOOT FAILURE</strong><small>'+String(error?.message||error)+'</small></div>';
+    }
+  })();
+  </script>
+</body>
+</html>
